@@ -9,6 +9,7 @@ import Partners from "../components/Partners.jsx";
 import BeneficiaryStory from "../components/Stories.jsx";
 import ChristmasFeature from "../components/ChristmasFeature.jsx";
 import SEO, { orgSchema } from "../components/seo.jsx";
+import ChristmasTheme from "../components/ChristmasTheme.jsx";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
         type="website"
         jsonLd={orgSchema}
       />
+      <ChristmasTheme />
       <Hero />
       <StatsBand />
       <About />

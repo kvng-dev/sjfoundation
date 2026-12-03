@@ -1159,12 +1159,11 @@ a {
   display: flex;
   align-items: center;
   width: max-content;
-  gap: 3rem;
+  gap: 5rem;
   margin: 0;
   padding: 1rem 0;
   list-style: none;
-
-  animation: partners-scroll 40s linear infinite;
+  animation: partners-scroll 70s linear infinite;
 }
 
 .partners__item {

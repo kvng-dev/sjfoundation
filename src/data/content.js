@@ -29,6 +29,9 @@ import sevenLogo from "../assets/logos/24Seven.png";
 import chiefolu from "../assets/logos/chiefolu.jpeg";
 import techarthon from "../assets/logos/techarthon.jpeg";
 import skillz from "../assets/logos/skillz.jpeg";
+import frutta from "../assets/logos/frutta.jpeg";
+import cali from "../assets/logos/cali.jpeg";
+import cardtonic from "../assets/logos/Cardtonic-logo-white-on-navy.png";
 import { FaInstagram, FaTiktok } from "react-icons/fa6";
 
 // Nav links point at sections on the landing page for now.
@@ -165,6 +168,9 @@ export const partners = [
   { name: "Chief Olu lawanson", logo: chiefolu },
   { name: "Techarthon", logo: techarthon },
   { name: "ConnectinSkillz", logo: skillz },
+  { name: "Frutta", logo: frutta },
+  { name: "Cali", logo: cali },
+  { name: "Cardtonic", logo: cardtonic },
 ];
 
 export const footerLinks = [

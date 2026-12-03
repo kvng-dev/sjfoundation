@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import Button from "./Button.jsx";
 import { Doodle } from "./Doodles.jsx";
-
+import ChristmasTree from "./ChristmasTree.jsx";
 import heroImg1 from "../assets/IMG_3112.JPG.jpeg";
 import heroImg2 from "../assets/santa-baby.jpeg";
 import heroImg3 from "../assets/IMG_3132.JPG.jpeg";
@@ -94,6 +94,7 @@ export default function Hero() {
         preload="auto"
         autoPlay={true}
       />
+      <ChristmasTree />
       <div className="hero__media">
         {heroImages.slice(0, loaded).map((image, index) => (
           <img
